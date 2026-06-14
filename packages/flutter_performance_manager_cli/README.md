@@ -1,11 +1,11 @@
-# flutter_performance_monitor_cli
+# flutter_performance_manager_cli
 
 Terminal CLI for Flutter performance monitoring.
 
 ## Installation
 
 ```bash
-dart pub global activate flutter_performance_monitor_cli
+dart pub global activate flutter_performance_manager_cli
 ```
 
 ## Commands

@@ -1,4 +1,4 @@
-import 'package:flutter_performance_monitor/flutter_performance_monitor.dart';
+import 'package:flutter_performance_manager/flutter_performance_manager.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

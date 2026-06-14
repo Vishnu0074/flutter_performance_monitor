@@ -86,7 +86,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.0.0"
-  flutter_performance_monitor:
+  flutter_performance_manager:
     dependency: "direct main"
     description:
       path: ".."
@@ -94,11 +94,12 @@ packages:
     source: path
     version: "1.0.0"
   flutter_performance_monitor_platform:
-    dependency: "direct overridden"
+    dependency: transitive
     description:
-      path: "../../flutter_performance_monitor_platform"
-      relative: true
-    source: path
+      name: flutter_performance_monitor_platform
+      sha256: e9d32f81f3369cfeaa984bdce11daa97c8f133e9716e3dc1d7ef6a957b5e5f2e
+      url: "https://pub.dev"
+    source: hosted
     version: "1.0.0"
   flutter_test:
     dependency: "direct dev"
@@ -312,4 +313,4 @@ packages:
     version: "3.0.3"
 sdks:
   dart: ">=3.11.1 <4.0.0"
-  flutter: ">=3.18.0-18.0.pre.54"
+  flutter: ">=3.24.0"

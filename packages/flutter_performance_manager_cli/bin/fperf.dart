@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:args/command_runner.dart';
-import 'package:flutter_performance_monitor_cli/src/commands/report_command.dart';
-import 'package:flutter_performance_monitor_cli/src/commands/run_command.dart';
+import 'package:flutter_performance_manager_cli/src/commands/report_command.dart';
+import 'package:flutter_performance_manager_cli/src/commands/run_command.dart';
 
 Future<void> main(List<String> arguments) async {
   final runner = CommandRunner('fperf', 'Flutter Performance Monitor CLI')

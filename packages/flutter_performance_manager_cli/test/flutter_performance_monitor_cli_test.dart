@@ -1,5 +1,5 @@
-import 'package:flutter_performance_monitor_cli/src/report/recommendation_engine.dart';
-import 'package:flutter_performance_monitor_cli/src/session/session_store.dart';
+import 'package:flutter_performance_manager_cli/src/report/recommendation_engine.dart';
+import 'package:flutter_performance_manager_cli/src/session/session_store.dart';
 import 'package:test/test.dart';
 
 void main() {

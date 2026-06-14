@@ -8,7 +8,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_performance_monitor:
+  flutter_performance_manager:
     path: ../
   dio: ^5.8.0+1
 

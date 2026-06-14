@@ -6,7 +6,7 @@ Monorepo for real-time Flutter performance monitoring in the terminal.
 
 | Package | Description |
 |---------|-------------|
-| [flutter_performance_monitor](packages/flutter_performance_monitor) | Developer-facing Flutter package |
+| [flutter_performance_manager](packages/flutter_performance_manager) | Developer-facing Flutter package |
 | [flutter_performance_monitor_platform](packages/flutter_performance_monitor_platform) | Native platform integrations |
 | [flutter_performance_monitor_cli](packages/flutter_performance_monitor_cli) | `fperf` CLI tool |
 

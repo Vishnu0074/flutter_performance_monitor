@@ -1,4 +1,4 @@
-# flutter_performance_monitor
+# flutter_performance_manager
 
 Real-time Flutter performance monitoring with live terminal dashboard and post-run analysis reports. Streams FPS, memory, widget rebuilds, navigation, and network metrics over WebSocket to a CLI dashboard.
 
@@ -46,7 +46,7 @@ Web is currently not supported because the package relies on native memory APIs 
                        │ WebSocket (JSON events)
                        ▼
 ┌─────────────────────────────────────────────────────┐
-│  fperf CLI (flutter_performance_monitor_cli)        │
+│  fperf CLI (flutter_performance_manager_cli)        │
 │   ├── WebSocketClient   ← connects to server        │
 │   ├── SessionStore      ← aggregates all events     │
 │   ├── TerminalDashboard ← live ANSI dashboard       │
@@ -84,14 +84,14 @@ The example demonstrates:
 ### Install CLI
 
 ```bash
-dart pub global activate flutter_performance_monitor_cli
+dart pub global activate flutter_performance_manager_cli
 ```
 
 ### Add Package
 
 ```yaml
 dependencies:
-  flutter_performance_monitor: ^1.0.0
+  flutter_performance_manager: ^1.0.0
 ```
 
 ### Initialize
@@ -114,13 +114,13 @@ Reports will be generated automatically after the session ends.
 
 ```yaml
 dependencies:
-  flutter_performance_monitor: ^1.0.0
+  flutter_performance_manager: ^1.0.0
 ```
 
 ### 2. Initialize before `runApp`
 
 ```dart
-import 'package:flutter_performance_monitor/flutter_performance_monitor.dart';
+import 'package:flutter_performance_manager/flutter_performance_manager.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -235,7 +235,7 @@ Use the provided Dio interceptor or call `NetworkCollector.record()` manually.
 **With Dio:**
 
 ```dart
-import 'package:flutter_performance_monitor/dio.dart';
+import 'package:flutter_performance_manager/dio.dart';
 
 final dio = Dio();
 dio.interceptors.add(PerformanceInterceptor());
@@ -324,7 +324,7 @@ When `FPERF_ENABLED=true`, all five tracking types are enabled. When `false` (de
 Install the CLI tool:
 
 ```bash
-dart pub global activate flutter_performance_monitor_cli
+dart pub global activate flutter_performance_manager_cli
 ```
 
 Run your app with live monitoring:
@@ -367,8 +367,8 @@ The CLI generates these files in the `reports/` directory:
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:flutter_performance_monitor/flutter_performance_monitor.dart';
-import 'package:flutter_performance_monitor/dio.dart';
+import 'package:flutter_performance_manager/flutter_performance_manager.dart';
+import 'package:flutter_performance_manager/dio.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

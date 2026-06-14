@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_performance_monitor/dio.dart';
-import 'package:flutter_performance_monitor/flutter_performance_monitor.dart';
+import 'package:flutter_performance_manager/dio.dart';
+import 'package:flutter_performance_manager/flutter_performance_manager.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_performance_monitor/flutter_performance_monitor.dart';
+import 'package:flutter_performance_manager/flutter_performance_manager.dart';
 
 class StudentDetailsPage extends StatelessWidget {
   const StudentDetailsPage({super.key});
