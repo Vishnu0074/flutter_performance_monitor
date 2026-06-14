@@ -1,0 +1,30 @@
+name: flutter_performance_monitor_workspace
+
+packages:
+  - packages/**
+  - examples/**
+
+command:
+  bootstrap:
+    runPubGetInParallel: true
+
+scripts:
+  analyze:
+    run: melos exec -- dart analyze .
+    description: Run dart analyze in all packages
+
+  test:flutter:
+    run: melos exec --ignore="flutter_performance_monitor_cli" -- flutter test
+    description: Run flutter test in Flutter packages
+
+  test:cli:
+    run: melos exec --scope="flutter_performance_monitor_cli" -- dart test
+    description: Run dart test in CLI package
+
+  test:
+    run: melos run test:flutter && melos run test:cli
+    description: Run all tests
+
+  format:
+    run: melos exec -- dart format .
+    description: Format all packages

@@ -1,0 +1,8 @@
+name: flutter_performance_monitor_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.11.1
+
+dev_dependencies:
+  melos: ^6.3.2

@@ -1,0 +1,29 @@
+name: flutter_performance_monitor
+description: Real-time Flutter performance monitoring for terminal dashboards and reports.
+version: 1.0.0
+homepage: https://github.com/example/flutter_performance_monitor
+
+environment:
+  sdk: ^3.11.1
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_performance_monitor_platform: ^1.0.0
+  dio: ^5.8.0+1
+  shelf: ^1.4.2
+  shelf_web_socket: ^2.0.1
+  web_socket_channel: ^3.0.2
+
+dependency_overrides:
+  flutter_performance_monitor_platform:
+    path: ../flutter_performance_monitor_platform
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
